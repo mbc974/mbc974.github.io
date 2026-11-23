@@ -5,7 +5,7 @@
    ⚠️  Bump le nom du cache (mbc-vN) à chaque déploiement
        important pour purger l'ancien contenu.
    ============================================================ */
-const CACHE = 'mbc-f2e2ac01-a9179608-5eb20c88';
+const CACHE = 'mbc-f2e2ac01-a9179608-5eb20c88-prm-phase2';
 const OFFLINE_URL = '/offline.html';
 const PRECACHE = [
   '/',

@@ -5,15 +5,16 @@
     "phase1": "CALENDRIER SENIOR PRM NORD.pdf, édition du 25/08/2026 à 21:21:42 (archivé : assets/documents/calendrier-prm-nord-2026-2027.pdf). L'équipe nommée en premier reçoit (art. 10 du règlement).",
     "saison": "Calendrier général sportif 2026-2027, version V2 (LRBB), lignes « PRM D1 » et « PRM D2 » : dates de 2e phase (identiques dans les deux divisions), de phase finale (Division 1 seulement) et du Trophée Coupe de France (TRCF).",
     "format": "Règlement sportif particulier PRM 2026/2027 (assets/documents/reglement-sportif-prm-2026-2027.pdf) : art. 3 (phases ; Division 1 = 4 premiers de chaque poule, Division 2 = 5e à 8e) et art. 4 (horaire officiel : vendredi 20h30).",
-    "scores": "J1 du 11/09/2026 : 73-52, résultat communiqué par le club le 13/09/2026. J2 : défaite 57-68 chez le Basket Club Dionysien 3, relevée le 19/09/2026 sur la feuille de match officielle et le résumé e-Marque signés de la rencontre n° 7 (quarts-temps 22-14, 14-13, 14-19, 18-11). À CONTRÔLER : ces deux documents datent la rencontre du 17/09/2026, alors que le calendrier de la Ligue du 25/08/2026 la place le 18/09. La date publiée reste celle du calendrier, dont dépendent le slug, l'ancre du tableau et l'appariement de set-calendrier-prm.py ; si la rencontre a bien été avancée d'un jour, il faut une dérogation de DATE, que la chaîne sait porter depuis le 24/09/2026 (voir la J3). J3 : défaite 60-76 face au Saint-Benoît Basket Club, au Gymnase de La Montagne, relevée le 01/10/2026 sur le résumé e-Marque de la rencontre n° 10 (PRM poule A ; mi-temps 29-40, seconde période 31-36 ; plus grand écart : 3 points pour le MBC, 27 pour Saint-Benoît). Le résumé date bien la rencontre du mercredi 30/09/2026, ce qui confirme la dérogation de date. À CONTRÔLER : il porte un coup d'envoi à 20h45, quand le site publie l'horaire officiel de 20h30 (art. 4), retenu faute d'information ; si le club confirme 20h45, corriger « heure » ET ajouter « heure » à la dérogation. J4 : défaite 40-58 face à l'Association MTG Basketball, au Gymnase de La Montagne, relevée le 10/10/2026 sur la feuille de match et le résumé e-Marque de la rencontre n° 13 (PRM poule A, vendredi 09/10/2026 à 20h30, arbitres Elise Y. et Champagnac F. ; mi-temps 15-32, seconde période 25-26 ; plus grand écart : 0 pour le MBC, 22 pour MTG ; Ricardo Jaofeno Zara meilleur marqueur du MBC avec 7 points, Thomas Irlepenne 19 points pour MTG). Date et horaire conformes au calendrier. L'édition du 25/08 du PDF de la Ligue ne porte encore aucun score.",
+    "scores": "J1 du 11/09/2026 : 73-52, résultat communiqué par le club le 13/09/2026. J2 : défaite 57-68 chez le Basket Club Dionysien 3, relevée le 19/09/2026 sur la feuille de match officielle et le résumé e-Marque signés de la rencontre n° 7 (quarts-temps 22-14, 14-13, 14-19, 18-11). À CONTRÔLER : ces deux documents datent la rencontre du 17/09/2026, alors que le calendrier de la Ligue du 25/08/2026 la place le 18/09. La date publiée reste celle du calendrier, dont dépendent le slug, l'ancre du tableau et l'appariement de set-calendrier-prm.py ; si la rencontre a bien été avancée d'un jour, il faut une dérogation de DATE, que la chaîne sait porter depuis le 24/09/2026 (voir la J3). J3 : défaite 60-76 face au Saint-Benoît Basket Club, au Gymnase de La Montagne, relevée le 01/10/2026 sur le résumé e-Marque de la rencontre n° 10 (PRM poule A ; mi-temps 29-40, seconde période 31-36 ; plus grand écart : 3 points pour le MBC, 27 pour Saint-Benoît). Le résumé date bien la rencontre du mercredi 30/09/2026, ce qui confirme la dérogation de date. À CONTRÔLER : il porte un coup d'envoi à 20h45, quand le site publie l'horaire officiel de 20h30 (art. 4), retenu faute d'information ; si le club confirme 20h45, corriger « heure » ET ajouter « heure » à la dérogation. J4 : défaite 40-58 face à l'Association MTG Basketball, au Gymnase de La Montagne, relevée le 10/10/2026 sur la feuille de match et le résumé e-Marque de la rencontre n° 13 (PRM poule A, vendredi 09/10/2026 à 20h30, arbitres Elise Y. et Champagnac F. ; mi-temps 15-32, seconde période 25-26 ; plus grand écart : 0 pour le MBC, 22 pour MTG ; Ricardo Jaofeno Zara meilleur marqueur du MBC avec 7 points, Thomas Irlepenne 19 points pour MTG). Date et horaire conformes au calendrier. L'édition du 25/08 du PDF de la Ligue ne porte encore aucun score. J6 : victoire 62-58 face à Sainte-Marie Basket 2, feuille de marque et résumé e-Marque de la rencontre n° 23 (30/10/2026, arbitres Biguena A. et Himidi H. ; quarts-temps 20-17, 11-14, 13-11, 18-16 ; plus grand écart : 12 pour le MBC, 6 pour Sainte-Marie ; 8 égalités ; Selemany S. 28 points pour Sainte-Marie). J7 : victoire 71-45 chez Picks Basket La Possession 3, feuille de marque et résumé e-Marque de la rencontre n° 28, jouée le jeudi 05/11/2026 (quarts-temps 9-13, 9-19, 8-19, 19-20 ; plus grand écart : 30 pour le MBC, 0 pour Picks). J5 du 23/10 : victoire 65-60 contre Sainte-Rose. Match n° 32 du 20/11 : victoire 43-42 à Saint-Leu 2. Ces deux résultats figurent sur https://www.feuille-de-match.fr/basket/montagne et les pages des adversaires.",
     "derogations": "J5 du 23/10/2026 contre Sainte-Rose. Rencontre inversée : le club (Alexandre) a communiqué le 14/09/2026 qu'elle se jouera au Gymnase de La Montagne. Le PDF de la Ligue du 25/08/2026 la place à Sainte-Rose. Voir le champ « derogation » de la rencontre. J3 contre Saint-Benoît. Rencontre avancée : le club (Alexandre) a communiqué le 24/09/2026 qu'elle se jouera le mercredi 30/09/2026 au Gymnase de La Montagne, au lieu du vendredi 02/10/2026 du PDF du 25/08/2026. Le coup d'envoi n'a pas été précisé : l'horaire officiel de 20h30 (art. 4) est conservé, à corriger dans « heure » ET en ajoutant « heure » à la dérogation s'il diffère. Le slug garde « 2-octobre » : c'est l'URL déjà publiée.",
-    "coupe": "Tours désignés d'après la légende du calendrier général : le 29/11/2026 est en jaune (« Finales régionales »), le 12/12/2026 en vert (« Finales zone »). La case TRCF du vendredi 04/09/2026, antérieure à la J1, n'est pas reprise : rien ne dit si le MBC l'a disputée."
+    "coupe": "Tours désignés d'après la légende du calendrier général : le 29/11/2026 est en jaune (« Finales régionales »), le 12/12/2026 en vert (« Finales zone »). La case TRCF du vendredi 04/09/2026, antérieure à la J1, n'est pas reprise : rien ne dit si le MBC l'a disputée.",
+    "phase2": "Phase 2 Division 2 (PRM-P2), poule A : calendrier du Comité de La Réunion reçu le 23/11/2026, 14 rencontres du MBC, vendredi 20h30 (aller 20/11 → 29/01, retour 05/02 → 19/03)."
   },
   "competition": {
     "nom": "Pré-Régionale Masculine",
     "zone": "Zone Nord",
     "saison": "2026/2027",
-    "phase": "Phase 1"
+    "phase": "2e phase"
   },
   "competitions": {
     "prm": {
@@ -35,9 +36,9 @@
       "detail": "Huit équipes de la zone Nord (la « poule de brassage » du calendrier de la Ligue), une rencontre contre chacune des sept autres. Le classement final décide de la division de la 2e phase."
     },
     "phase2": {
-      "nom": "2e phase · Division 1 ou 2",
+      "nom": "2e phase · Division 2 · Poule A",
       "court": "2e phase",
-      "detail": "Les quatre premiers de chaque poule forment la Division 1, les quatre suivants la Division 2. Chaque division se joue en aller-retour : quatorze journées, aux mêmes dates dans les deux divisions."
+      "detail": "Le MBC dispute quatorze journées en aller-retour en Division 2, poule A."
     },
     "finale": {
       "nom": "Phase finale · Division 1",
@@ -48,14 +49,55 @@
   "poule": {
     "nom": "Poule A · zone Nord",
     "equipes": [
-      { "nom": "Association MTG Basketball", "court": "MTG Basketball", "sigle": "MTG", "logo": "mtg" },
-      { "nom": "Basket Club Dionysien 3", "court": "Dionysien 3", "sigle": "BCD3", "logo": "bcd3" },
-      { "nom": "Basket Club Jeunesse Sportive Sainte-Rosienne", "court": "Sainte-Rose", "sigle": "BJSSR", "logo": "bjssr" },
-      { "nom": "Basket Club Sainte-Suzanne", "court": "Sainte-Suzanne", "sigle": "BC2S", "logo": "bc2s" },
-      { "nom": "La Montagne Basket Club", "court": "MBC", "sigle": "MBC", "logo": null, "mbc": true },
-      { "nom": "Picks Basket La Possession 3", "court": "Picks La Possession 3", "sigle": "PICKS3", "logo": "picks3" },
-      { "nom": "Saint-Benoît Basket Club", "court": "Saint-Benoît", "sigle": "SBBC", "logo": "sbbc" },
-      { "nom": "Sainte-Marie Basket 2", "court": "Sainte-Marie 2", "sigle": "SMB2", "logo": "smb2" }
+      {
+        "nom": "Association MTG Basketball",
+        "court": "MTG Basketball",
+        "sigle": "MTG",
+        "logo": "mtg"
+      },
+      {
+        "nom": "Basket Club Dionysien 3",
+        "court": "Dionysien 3",
+        "sigle": "BCD3",
+        "logo": "bcd3"
+      },
+      {
+        "nom": "Basket Club Jeunesse Sportive Sainte-Rosienne",
+        "court": "Sainte-Rose",
+        "sigle": "BJSSR",
+        "logo": "bjssr"
+      },
+      {
+        "nom": "Basket Club Sainte-Suzanne",
+        "court": "Sainte-Suzanne",
+        "sigle": "BC2S",
+        "logo": "bc2s"
+      },
+      {
+        "nom": "La Montagne Basket Club",
+        "court": "MBC",
+        "sigle": "MBC",
+        "logo": null,
+        "mbc": true
+      },
+      {
+        "nom": "Picks Basket La Possession 3",
+        "court": "Picks La Possession 3",
+        "sigle": "PICKS3",
+        "logo": "picks3"
+      },
+      {
+        "nom": "Saint-Benoît Basket Club",
+        "court": "Saint-Benoît",
+        "sigle": "SBBC",
+        "logo": "sbbc"
+      },
+      {
+        "nom": "Sainte-Marie Basket 2",
+        "court": "Sainte-Marie 2",
+        "sigle": "SMB2",
+        "logo": "smb2"
+      }
     ]
   },
   "club": {
@@ -140,8 +182,17 @@
       "heure": "20:30",
       "duree": 150,
       "domicile": true,
-      "revision": { "n": 1, "le": "2026-09-24", "motif": "Date avancée du vendredi 02/10 au mercredi 30/09 (dérogation)" },
-      "derogation": { "date": "2026-09-30", "dateLigue": "2026-10-02", "le": "2026-09-24", "source": "Rencontre avancée : le club (Alexandre) a communiqué le 24/09/2026 qu'elle se jouera le mercredi 30/09/2026 au Gymnase de La Montagne. Le PDF de la Ligue du 25/08/2026 la place le vendredi 02/10/2026 à 20h30. Coup d'envoi non précisé : l'horaire officiel de 20h30 est conservé." },
+      "revision": {
+        "n": 1,
+        "le": "2026-09-24",
+        "motif": "Date avancée du vendredi 02/10 au mercredi 30/09 (dérogation)"
+      },
+      "derogation": {
+        "date": "2026-09-30",
+        "dateLigue": "2026-10-02",
+        "le": "2026-09-24",
+        "source": "Rencontre avancée : le club (Alexandre) a communiqué le 24/09/2026 qu'elle se jouera le mercredi 30/09/2026 au Gymnase de La Montagne. Le PDF de la Ligue du 25/08/2026 la place le vendredi 02/10/2026 à 20h30. Coup d'envoi non précisé : l'horaire officiel de 20h30 est conservé."
+      },
       "adversaire": "Saint-Benoît Basket Club",
       "adversaireCourt": "Saint-Benoît",
       "sigle": "SBBC",
@@ -198,7 +249,11 @@
       "heure": "20:30",
       "duree": 150,
       "domicile": true,
-      "derogation": { "domicile": true, "le": "2026-09-14", "source": "Rencontre inversée : le club (Alexandre) a communiqué le 14/09/2026 qu'elle se jouera au Gymnase de La Montagne. Le PDF de la Ligue du 25/08/2026 la place à Sainte-Rose." },
+      "derogation": {
+        "domicile": true,
+        "le": "2026-09-14",
+        "source": "Rencontre inversée : le club (Alexandre) a communiqué le 14/09/2026 qu'elle se jouera au Gymnase de La Montagne. Le PDF de la Ligue du 25/08/2026 la place à Sainte-Rose."
+      },
       "adversaire": "Basket Club Jeunesse Sportive Sainte-Rosienne",
       "adversaireCourt": "Sainte-Rose",
       "sigle": "BJSSR",
@@ -206,14 +261,17 @@
       "lieu": "gymnase",
       "entreeLibre": true,
       "affiche": null,
-      "statut": "a-venir",
-      "score": null,
+      "statut": "joue",
+      "score": {
+        "mbc": 65,
+        "adverse": 60
+      },
       "benevoles": [
         "Responsable de salle",
         "Chrono",
         "eMarque"
       ],
-      "intro": "Cinquième journée du championnat et quatrième rencontre à domicile, au Gymnase de La Montagne. Entrée libre. Le calendrier de la Ligue la plaçait à Sainte-Rose : la rencontre a été inversée."
+      "intro": "En 5e journée du brassage, le MBC bat Sainte-Rose 65 à 60 au Gymnase de La Montagne."
     },
     {
       "slug": "mbc-sainte-marie-2-30-octobre-2026",
@@ -231,21 +289,24 @@
       "lieu": "gymnase",
       "entreeLibre": true,
       "affiche": null,
-      "statut": "a-venir",
-      "score": null,
+      "statut": "joue",
+      "score": {
+        "mbc": 62,
+        "adverse": 58
+      },
       "benevoles": [
         "Responsable de salle",
         "Chrono",
         "eMarque"
       ],
-      "intro": "Sixième journée du championnat et cinquième — et dernière — rencontre à domicile de la phase 1, au Gymnase de La Montagne. Entrée libre."
+      "intro": "Sixième journée, au Gymnase de La Montagne : le MBC s'impose 62 à 58 face à Sainte-Marie Basket 2, au terme d'un match serré. Les deux équipes sont à égalité à la pause (31-31), le MBC prend un peu d'avance au troisième quart-temps (13-11) et tient bon dans le dernier (18-16). Kylian Imache-Simene est le meilleur marqueur du MBC avec 18 points, devant Kainoa Ruellan (12) et Simon Oswald Hoarau (11)."
     },
     {
       "slug": "mbc-picks-la-possession-3-6-novembre-2026",
       "competition": "prm",
       "phase": "brassage",
       "journee": 7,
-      "date": "2026-11-06",
+      "date": "2026-11-05",
       "heure": "20:30",
       "duree": 150,
       "domicile": false,
@@ -256,35 +317,447 @@
       "lieu": null,
       "entreeLibre": false,
       "affiche": null,
+      "statut": "joue",
+      "score": {
+        "mbc": 71,
+        "adverse": 45
+      },
+      "benevoles": [],
+      "intro": "Septième et dernière journée de la phase 1, à La Possession : le MBC s'impose 71 à 45 chez Picks Basket La Possession 3, le jeudi 5 novembre. Dès la pause, l'écart est fait (18-32), et le MBC a compté jusqu'à 30 points d'avance. Matthieu Andéol est le meilleur marqueur du MBC avec 16 points, devant Kylian Imache-Simene (14).",
+      "derogation": {
+        "date": "2026-11-05",
+        "dateLigue": "2026-11-06",
+        "le": "2026-11-23",
+        "source": "Rencontre jouée le jeudi 05/11/2026 à 20h30 à La Possession (feuille de marque et résumé e-Marque de la rencontre n° 28, PRM poule A), au lieu du vendredi 06/11 du PDF de la Ligue du 25/08/2026. Date de communication de la dérogation non connue : « le » correspond au jour de la saisie."
+      },
+      "revision": {
+        "n": 1,
+        "le": "2026-11-23",
+        "motif": "Date avancée du vendredi 06/11 au jeudi 05/11 (dérogation)"
+      }
+    },
+    {
+      "slug": "mbc-saint-leu-2-20-novembre-2026",
+      "competition": "prm",
+      "phase": "phase2",
+      "journee": 1,
+      "manche": "aller",
+      "date": "2026-11-20",
+      "heure": "20:30",
+      "duree": 150,
+      "domicile": false,
+      "adversaire": "BC Saint Leu 2",
+      "adversaireCourt": "Saint-Leu 2",
+      "sigle": "BCSL2",
+      "logo": "bc-saint-leu-2",
+      "lieu": null,
+      "entreeLibre": false,
+      "affiche": null,
+      "statut": "joue",
+      "score": {
+        "mbc": 43,
+        "adverse": 42
+      },
+      "benevoles": [],
+      "intro": "Le MBC lance sa 2e phase en Division 2, poule A, par une victoire 43 à 42 chez Saint-Leu 2. Rencontre n° 32 du calendrier du Comité."
+    },
+    {
+      "slug": "mbc-mtg-27-novembre-2026",
+      "competition": "prm",
+      "phase": "phase2",
+      "journee": 2,
+      "manche": "aller",
+      "date": "2026-11-27",
+      "heure": "20:30",
+      "duree": 150,
+      "domicile": false,
+      "adversaire": "Association MTG Basketball",
+      "adversaireCourt": "MTG Basketball",
+      "sigle": "MTG",
+      "logo": "mtg",
+      "lieu": null,
+      "entreeLibre": false,
+      "affiche": null,
       "statut": "a-venir",
       "score": null,
       "benevoles": [],
-      "intro": "Septième et dernière journée de la phase 1, en déplacement chez Picks Basket La Possession 3."
+      "intro": "2e journée aller de la 2e phase (Division 2, poule A), en déplacement chez Association MTG Basketball. Rencontre n° 8 du calendrier du Comité."
+    },
+    {
+      "slug": "mbc-saint-pierre-3-4-decembre-2026",
+      "competition": "prm",
+      "phase": "phase2",
+      "journee": 3,
+      "manche": "aller",
+      "date": "2026-12-04",
+      "heure": "20:30",
+      "duree": 150,
+      "domicile": true,
+      "adversaire": "Saint Pierre Basket Ball 3",
+      "adversaireCourt": "Saint-Pierre 3",
+      "sigle": "SPBB3",
+      "logo": null,
+      "lieu": "gymnase",
+      "entreeLibre": true,
+      "affiche": null,
+      "statut": "a-venir",
+      "score": null,
+      "benevoles": [
+        "Responsable de salle",
+        "Chrono",
+        "eMarque"
+      ],
+      "intro": "3e journée aller de la 2e phase (Division 2, poule A), au Gymnase de La Montagne. Rencontre n° 11 du calendrier du Comité. Entrée libre."
+    },
+    {
+      "slug": "mbc-dionysien-3-11-decembre-2026",
+      "competition": "prm",
+      "phase": "phase2",
+      "journee": 4,
+      "manche": "aller",
+      "date": "2026-12-11",
+      "heure": "20:30",
+      "duree": 150,
+      "domicile": false,
+      "adversaire": "Basket Club Dionysien 3",
+      "adversaireCourt": "Dionysien 3",
+      "sigle": "BCD3",
+      "logo": "bcd3",
+      "lieu": null,
+      "entreeLibre": false,
+      "affiche": null,
+      "statut": "a-venir",
+      "score": null,
+      "benevoles": [],
+      "intro": "4e journée aller de la 2e phase (Division 2, poule A), en déplacement chez Basket Club Dionysien 3. Rencontre n° 13 du calendrier du Comité."
+    },
+    {
+      "slug": "mbc-saint-joseph-18-decembre-2026",
+      "competition": "prm",
+      "phase": "phase2",
+      "journee": 5,
+      "manche": "aller",
+      "date": "2026-12-18",
+      "heure": "20:30",
+      "duree": 150,
+      "domicile": true,
+      "adversaire": "Saint Joseph Basket Club",
+      "adversaireCourt": "Saint-Joseph",
+      "sigle": "SJBC",
+      "logo": null,
+      "lieu": "gymnase",
+      "entreeLibre": true,
+      "affiche": null,
+      "statut": "a-venir",
+      "score": null,
+      "benevoles": [
+        "Responsable de salle",
+        "Chrono",
+        "eMarque"
+      ],
+      "intro": "5e journée aller de la 2e phase (Division 2, poule A), au Gymnase de La Montagne. Rencontre n° 19 du calendrier du Comité. Entrée libre."
+    },
+    {
+      "slug": "mbc-saint-benoit-22-janvier-2027",
+      "competition": "prm",
+      "phase": "phase2",
+      "journee": 6,
+      "manche": "aller",
+      "date": "2027-01-22",
+      "heure": "20:30",
+      "duree": 150,
+      "domicile": false,
+      "adversaire": "Saint Benoît Basket Club",
+      "adversaireCourt": "Saint-Benoît",
+      "sigle": "SBBC",
+      "logo": "sbbc",
+      "lieu": null,
+      "entreeLibre": false,
+      "affiche": null,
+      "statut": "a-venir",
+      "score": null,
+      "benevoles": [],
+      "intro": "6e journée aller de la 2e phase (Division 2, poule A), en déplacement chez Saint Benoît Basket Club. Rencontre n° 22 du calendrier du Comité."
+    },
+    {
+      "slug": "mbc-tamponnaise-3-29-janvier-2027",
+      "competition": "prm",
+      "phase": "phase2",
+      "journee": 7,
+      "manche": "aller",
+      "date": "2027-01-29",
+      "heure": "20:30",
+      "duree": 150,
+      "domicile": false,
+      "adversaire": "La Tamponnaise Basket Ball 3",
+      "adversaireCourt": "Tamponnaise 3",
+      "sigle": "LTBB3",
+      "logo": null,
+      "lieu": null,
+      "entreeLibre": false,
+      "affiche": null,
+      "statut": "a-venir",
+      "score": null,
+      "benevoles": [],
+      "intro": "7e journée aller de la 2e phase (Division 2, poule A), en déplacement chez La Tamponnaise Basket Ball 3. Rencontre n° 26 du calendrier du Comité."
+    },
+    {
+      "slug": "mbc-saint-leu-2-5-fevrier-2027",
+      "competition": "prm",
+      "phase": "phase2",
+      "journee": 1,
+      "manche": "retour",
+      "date": "2027-02-05",
+      "heure": "20:30",
+      "duree": 150,
+      "domicile": true,
+      "adversaire": "BC Saint Leu 2",
+      "adversaireCourt": "Saint-Leu 2",
+      "sigle": "BCSL2",
+      "logo": null,
+      "lieu": "gymnase",
+      "entreeLibre": true,
+      "affiche": null,
+      "statut": "a-venir",
+      "score": null,
+      "benevoles": [
+        "Responsable de salle",
+        "Chrono",
+        "eMarque"
+      ],
+      "intro": "Première journée retour de la 2e phase (Division 2, poule A), au Gymnase de La Montagne. Rencontre n° 32 du calendrier du Comité. Entrée libre."
+    },
+    {
+      "slug": "mbc-mtg-12-fevrier-2027",
+      "competition": "prm",
+      "phase": "phase2",
+      "journee": 2,
+      "manche": "retour",
+      "date": "2027-02-12",
+      "heure": "20:30",
+      "duree": 150,
+      "domicile": true,
+      "adversaire": "Association MTG Basketball",
+      "adversaireCourt": "MTG Basketball",
+      "sigle": "MTG",
+      "logo": "mtg",
+      "lieu": "gymnase",
+      "entreeLibre": true,
+      "affiche": null,
+      "statut": "a-venir",
+      "score": null,
+      "benevoles": [
+        "Responsable de salle",
+        "Chrono",
+        "eMarque"
+      ],
+      "intro": "2e journée retour de la 2e phase (Division 2, poule A), au Gymnase de La Montagne. Rencontre n° 36 du calendrier du Comité. Entrée libre."
+    },
+    {
+      "slug": "mbc-saint-pierre-3-19-fevrier-2027",
+      "competition": "prm",
+      "phase": "phase2",
+      "journee": 3,
+      "manche": "retour",
+      "date": "2027-02-19",
+      "heure": "20:30",
+      "duree": 150,
+      "domicile": false,
+      "adversaire": "Saint Pierre Basket Ball 3",
+      "adversaireCourt": "Saint-Pierre 3",
+      "sigle": "SPBB3",
+      "logo": null,
+      "lieu": null,
+      "entreeLibre": false,
+      "affiche": null,
+      "statut": "a-venir",
+      "score": null,
+      "benevoles": [],
+      "intro": "3e journée retour de la 2e phase (Division 2, poule A), en déplacement chez Saint Pierre Basket Ball 3. Rencontre n° 39 du calendrier du Comité."
+    },
+    {
+      "slug": "mbc-dionysien-3-26-fevrier-2027",
+      "competition": "prm",
+      "phase": "phase2",
+      "journee": 4,
+      "manche": "retour",
+      "date": "2027-02-26",
+      "heure": "20:30",
+      "duree": 150,
+      "domicile": true,
+      "adversaire": "Basket Club Dionysien 3",
+      "adversaireCourt": "Dionysien 3",
+      "sigle": "BCD3",
+      "logo": "bcd3",
+      "lieu": "gymnase",
+      "entreeLibre": true,
+      "affiche": null,
+      "statut": "a-venir",
+      "score": null,
+      "benevoles": [
+        "Responsable de salle",
+        "Chrono",
+        "eMarque"
+      ],
+      "intro": "4e journée retour de la 2e phase (Division 2, poule A), au Gymnase de La Montagne. Rencontre n° 41 du calendrier du Comité. Entrée libre."
+    },
+    {
+      "slug": "mbc-saint-joseph-5-mars-2027",
+      "competition": "prm",
+      "phase": "phase2",
+      "journee": 5,
+      "manche": "retour",
+      "date": "2027-03-05",
+      "heure": "20:30",
+      "duree": 150,
+      "domicile": false,
+      "adversaire": "Saint Joseph Basket Club",
+      "adversaireCourt": "Saint-Joseph",
+      "sigle": "SJBC",
+      "logo": null,
+      "lieu": null,
+      "entreeLibre": false,
+      "affiche": null,
+      "statut": "a-venir",
+      "score": null,
+      "benevoles": [],
+      "intro": "5e journée retour de la 2e phase (Division 2, poule A), en déplacement chez Saint Joseph Basket Club. Rencontre n° 47 du calendrier du Comité."
+    },
+    {
+      "slug": "mbc-saint-benoit-12-mars-2027",
+      "competition": "prm",
+      "phase": "phase2",
+      "journee": 6,
+      "manche": "retour",
+      "date": "2027-03-12",
+      "heure": "20:30",
+      "duree": 150,
+      "domicile": true,
+      "adversaire": "Saint Benoît Basket Club",
+      "adversaireCourt": "Saint-Benoît",
+      "sigle": "SBBC",
+      "logo": "sbbc",
+      "lieu": "gymnase",
+      "entreeLibre": true,
+      "affiche": null,
+      "statut": "a-venir",
+      "score": null,
+      "benevoles": [
+        "Responsable de salle",
+        "Chrono",
+        "eMarque"
+      ],
+      "intro": "6e journée retour de la 2e phase (Division 2, poule A), au Gymnase de La Montagne. Rencontre n° 50 du calendrier du Comité. Entrée libre."
+    },
+    {
+      "slug": "mbc-tamponnaise-3-19-mars-2027",
+      "competition": "prm",
+      "phase": "phase2",
+      "journee": 7,
+      "manche": "retour",
+      "date": "2027-03-19",
+      "heure": "20:30",
+      "duree": 150,
+      "domicile": true,
+      "adversaire": "La Tamponnaise Basket Ball 3",
+      "adversaireCourt": "Tamponnaise 3",
+      "sigle": "LTBB3",
+      "logo": null,
+      "lieu": "gymnase",
+      "entreeLibre": true,
+      "affiche": null,
+      "statut": "a-venir",
+      "score": null,
+      "benevoles": [
+        "Responsable de salle",
+        "Chrono",
+        "eMarque"
+      ],
+      "intro": "7e journée retour de la 2e phase (Division 2, poule A), au Gymnase de La Montagne. Rencontre n° 54 du calendrier du Comité. Entrée libre."
     }
   ],
   "echeances": [
-    { "date": "2026-09-26", "competition": "trcf", "etat": "selon-qualification" },
-    { "date": "2026-10-17", "competition": "trcf", "etat": "selon-qualification" },
-    { "date": "2026-11-14", "competition": "trcf", "etat": "selon-qualification" },
-    { "date": "2026-11-20", "competition": "prm", "phase": "phase2", "journee": 1, "manche": "aller", "heure": "20:30", "duree": 150, "etat": "a-determiner" },
-    { "date": "2026-11-27", "competition": "prm", "phase": "phase2", "journee": 2, "manche": "aller", "heure": "20:30", "duree": 150, "etat": "a-determiner" },
-    { "date": "2026-11-29", "competition": "trcf", "tour": "Finale régionale", "etat": "selon-qualification" },
-    { "date": "2026-12-04", "competition": "prm", "phase": "phase2", "journee": 3, "manche": "aller", "heure": "20:30", "duree": 150, "etat": "a-determiner" },
-    { "date": "2026-12-11", "competition": "prm", "phase": "phase2", "journee": 4, "manche": "aller", "heure": "20:30", "duree": 150, "etat": "a-determiner" },
-    { "date": "2026-12-12", "competition": "trcf", "tour": "Finale de zone", "etat": "selon-qualification" },
-    { "date": "2026-12-18", "competition": "prm", "phase": "phase2", "journee": 5, "manche": "aller", "heure": "20:30", "duree": 150, "etat": "a-determiner" },
-    { "date": "2027-01-22", "competition": "prm", "phase": "phase2", "journee": 6, "manche": "aller", "heure": "20:30", "duree": 150, "etat": "a-determiner" },
-    { "date": "2027-01-29", "competition": "prm", "phase": "phase2", "journee": 7, "manche": "aller", "heure": "20:30", "duree": 150, "etat": "a-determiner" },
-    { "date": "2027-02-05", "competition": "prm", "phase": "phase2", "journee": 1, "manche": "retour", "heure": "20:30", "duree": 150, "etat": "a-determiner" },
-    { "date": "2027-02-12", "competition": "prm", "phase": "phase2", "journee": 2, "manche": "retour", "heure": "20:30", "duree": 150, "etat": "a-determiner" },
-    { "date": "2027-02-19", "competition": "prm", "phase": "phase2", "journee": 3, "manche": "retour", "heure": "20:30", "duree": 150, "etat": "a-determiner" },
-    { "date": "2027-02-26", "competition": "prm", "phase": "phase2", "journee": 4, "manche": "retour", "heure": "20:30", "duree": 150, "etat": "a-determiner" },
-    { "date": "2027-03-05", "competition": "prm", "phase": "phase2", "journee": 5, "manche": "retour", "heure": "20:30", "duree": 150, "etat": "a-determiner" },
-    { "date": "2027-03-12", "competition": "prm", "phase": "phase2", "journee": 6, "manche": "retour", "heure": "20:30", "duree": 150, "etat": "a-determiner" },
-    { "date": "2027-03-19", "competition": "prm", "phase": "phase2", "journee": 7, "manche": "retour", "heure": "20:30", "duree": 150, "etat": "a-determiner" },
-    { "date": "2027-04-02", "competition": "prm", "phase": "finale", "tour": "Demi-finale aller", "heure": "20:30", "duree": 150, "etat": "selon-classement" },
-    { "date": "2027-04-09", "competition": "prm", "phase": "finale", "tour": "Demi-finale retour", "heure": "20:30", "duree": 150, "etat": "selon-classement" },
-    { "date": "2027-04-16", "competition": "prm", "phase": "finale", "tour": "Finale aller", "heure": "20:30", "duree": 150, "etat": "selon-classement" },
-    { "date": "2027-04-23", "competition": "prm", "phase": "finale", "tour": "Finale retour", "heure": "20:30", "duree": 150, "etat": "selon-classement" }
-  ]
+    {
+      "date": "2026-09-26",
+      "competition": "trcf",
+      "etat": "selon-qualification"
+    },
+    {
+      "date": "2026-10-17",
+      "competition": "trcf",
+      "etat": "selon-qualification"
+    },
+    {
+      "date": "2026-11-14",
+      "competition": "trcf",
+      "etat": "selon-qualification"
+    },
+    {
+      "date": "2026-11-29",
+      "competition": "trcf",
+      "tour": "Finale régionale",
+      "etat": "selon-qualification"
+    },
+    {
+      "date": "2026-12-12",
+      "competition": "trcf",
+      "tour": "Finale de zone",
+      "etat": "selon-qualification"
+    }
+  ],
+  "poulePhase2": {
+    "nom": "2e phase · Division 2 · Poule A",
+    "source": "Calendrier PRM-P2 « Pré régionale masculine – Phase 2 », Poule A, Comité de La Réunion (capture reçue le 23/11/2026). L'équipe nommée en premier reçoit ; le retour (matchs 29 à 56) inverse l'équipe qui reçoit.",
+    "equipes": [
+      {
+        "nom": "Saint Joseph Basket Club",
+        "court": "Saint-Joseph",
+        "sigle": "SJBC",
+        "logo": null
+      },
+      {
+        "nom": "Saint Benoît Basket Club",
+        "court": "Saint-Benoît",
+        "sigle": "SBBC",
+        "logo": "sbbc"
+      },
+      {
+        "nom": "La Tamponnaise Basket Ball 3",
+        "court": "Tamponnaise 3",
+        "sigle": "LTBB3",
+        "logo": null
+      },
+      {
+        "nom": "BC Saint Leu 2",
+        "court": "Saint-Leu 2",
+        "sigle": "BCSL2",
+        "logo": null
+      },
+      {
+        "nom": "Saint Pierre Basket Ball 3",
+        "court": "Saint-Pierre 3",
+        "sigle": "SPBB3",
+        "logo": null
+      },
+      {
+        "nom": "Basket Club Dionysien 3",
+        "court": "Dionysien 3",
+        "sigle": "BCD3",
+        "logo": "bcd3"
+      },
+      {
+        "nom": "Association MTG Basketball",
+        "court": "MTG Basketball",
+        "sigle": "MTG",
+        "logo": "mtg"
+      },
+      {
+        "nom": "La Montagne Basket Club",
+        "court": "MBC",
+        "sigle": "MBC",
+        "logo": null,
+        "mbc": true
+      }
+    ]
+  }
 }
