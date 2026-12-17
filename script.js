@@ -2287,6 +2287,23 @@ MBC.dateLongue = function (d, avecAnnee) {
 (function () {
   'use strict';
   if (!document.querySelector('[data-mc]') || !window.MBC || !MBC.instant) return;
+  // Résultats FFBB du 17 décembre. Ne rien remplacer après la prochaine génération de l’accueil.
+  var accueil = document.querySelector('[data-mc="accueil"][data-publie="2026-11-23T12:28"]');
+  if (accueil) {
+    var fiche = accueil.querySelector('template[data-mc-t="dernier"][data-id="m-2026-12-11"]');
+    if (fiche) fiche.innerHTML = "<article class=\"mc-res mc-res--d\" data-id=\"m-2026-12-11\" data-debut=\"2026-12-11T20:30:00+04:00\" data-fin=\"2026-12-11T23:00:00+04:00\">\n      <div class=\"mc-res__top\"><h3 class=\"mc-eyebrow mc-eyebrow--calme\">Dernier résultat</h3><p class=\"mc-tags\"><span class=\"mc-tag\">PRM · 2e phase · J4 aller</span><span class=\"mc-tag mc-tag--date\"><time datetime=\"2026-12-11T20:30:00+04:00\">ven. 11 déc.</time></span></p></div>\n      <p class=\"sr-only\">Le MBC s’incline 62–56 face au Basket Club Dionysien 3 au gymnase de Joinville.</p>\n      <div class=\"mc-board\" aria-hidden=\"true\"><p class=\"mc-row\"><span class=\"mc-crest\" aria-hidden=\"true\"><img src=\"/assets/logos/clubs/bcd3-144.webp\" srcset=\"/assets/logos/clubs/bcd3-144.webp 144w, /assets/logos/clubs/bcd3.webp 288w\" sizes=\"40px\" alt=\"\" width=\"288\" height=\"288\" loading=\"lazy\" decoding=\"async\"></span><span class=\"mc-row__n\">Dionysien 3</span><span class=\"mc-row__s\">62</span></p><p class=\"mc-row\"><span class=\"mc-crest\" aria-hidden=\"true\"><img src=\"/assets/logos/mbc-logo.webp\" alt=\"\" width=\"288\" height=\"296\" loading=\"lazy\" decoding=\"async\"></span><span class=\"mc-row__n\">MBC</span><span class=\"mc-row__s\">56</span></p></div>\n      <p class=\"mc-res__foot\"><span class=\"mc-issue mc-issue--d\" aria-hidden=\"true\">Défaite</span><span class=\"mc-res__lieu\">Chez l’adversaire</span><a class=\"mc-lien\" href=\"/matchs/mbc-dionysien-3-11-decembre-2026/\">Fiche du match<span class=\"sr-only\"> Dionysien 3 vs MBC</span></a></p>\n      <p class=\"mc-bilan\">Bilan en championnat : 5 victoires, 6 défaites</p>\n    <p class=\"mc-bilan\"><a href=\"/matchs/mbc-saint-pierre-3-4-decembre-2026/\">4 déc. · MBC 59–65 Saint-Pierre 3</a></p><p class=\"mc-bilan\"><a href=\"/matchs/mbc-mtg-27-novembre-2026/\">27 nov. · MTG Basketball 68–67 MBC</a></p></article>";
+    var jeunes = document.querySelector('[data-mc="u13"]');
+    if (jeunes) jeunes.insertAdjacentHTML('beforebegin', "<div class=\"mc\"><section class=\"mc-suite\"><h3 class=\"mc-suite__t\">U13 · Division 2 · Phase 2</h3><ul class=\"mc-list\"><li class=\"mc-i\"><div class=\"mc-i__a\"><span class=\"mc-i__d\">13 déc.</span><span class=\"mc-i__corps\">Trois-Bassins <strong>35–56</strong> MBC</span></div></li><li class=\"mc-i\"><div class=\"mc-i__a\"><span class=\"mc-i__d\">6 déc.</span><span class=\"mc-i__corps\">Saint-Leu 2 <strong>–</strong> MBC · Score à confirmer</span></div></li><li class=\"mc-i\"><div class=\"mc-i__a\"><span class=\"mc-i__d\">29 nov.</span><span class=\"mc-i__corps\">MBC <strong>36–66</strong> Sainte-Suzanne</span></div></li></ul></section><section class=\"mc-suite\"><h3 class=\"mc-suite__t\">U15 · Division 3 · Phase 2</h3><ul class=\"mc-list\"><li class=\"mc-i\"><div class=\"mc-i__a\"><span class=\"mc-i__d\">12 déc.</span><span class=\"mc-i__corps\">Plaine des Cafres <strong>20–0</strong> MBC</span></div></li><li class=\"mc-i\"><div class=\"mc-i__a\"><span class=\"mc-i__d\">5 déc.</span><span class=\"mc-i__corps\">MBC <strong>36–63</strong> Sainte-Suzanne</span></div></li></ul></section></div>");
+    var scores = {'m-2026-11-27':'68–67','m-2026-12-04':'59–65','m-2026-12-11':'62–56'};
+    Object.keys(scores).forEach(function (id) {
+      var badge = accueil.querySelector('li[data-id="' + id + '"] .mc-i__etat');
+      if (badge) {
+        badge.removeAttribute('data-avenir');
+        badge.textContent = scores[id];
+      }
+    });
+  }
+
   var doux = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   var MIN = 6e4, H = 36e5, J = 864e5;
   var minuteur = null;
