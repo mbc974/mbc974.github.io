@@ -4,10 +4,10 @@
   "avis": {
     "le": "2026-09-30",
     "jusqu": "2026-10-04",
-    "titre": "Dimanche 4\u00a0octobre : rencontre annulée.",
+    "titre": "Dimanche 4 octobre : rencontre annulée.",
     "texte": "La Ligue a déclaré le forfait général des Aiglons d’Orient pour toute la saison. Les autres dates ne changent pas.",
-    "agenda": "Dates déjà dans votre agenda ? Supprimez celle du 4\u00a0octobre à la main : elle ne s’efface pas toute seule.",
-    "source": "Depuis, la Ligue Régionale de Basket-Ball de La Réunion a déclaré le forfait général des Aiglons d’Orient (courriel aux clubs du 30\u00a0septembre 2026) : leurs rencontres sont annulées, le reste du calendrier est inchangé."
+    "agenda": "Dates déjà dans votre agenda ? Supprimez celle du 4 octobre à la main : elle ne s’efface pas toute seule.",
+    "source": "Depuis, la Ligue Régionale de Basket-Ball de La Réunion a déclaré le forfait général des Aiglons d’Orient (courriel aux clubs du 30 septembre 2026) : leurs rencontres sont annulées, le reste du calendrier est inchangé."
   },
   "_sources": {
     "calendrier": "Export du Comité de La Réunion de Basket-Ball, « DMU13 — Départementale masculine U13 », poule A, édition du 21/08/2026 à 12:51:41. Transmis au club le 17/09/2026 (archivé, ramené en noir et blanc : assets/documents/calendrier-u13-2026-2027.png). L'équipe nommée en premier reçoit : c'est l'ordre des colonnes de l'export qui porte domicile/extérieur, comme pour le calendrier des seniors.",
@@ -46,7 +46,10 @@
         "sigle": "AO",
         "logo": null,
         "ville": "Saint-Denis",
-        "forfait": { "portee": "général", "le": "2026-09-30" }
+        "forfait": {
+          "portee": "général",
+          "le": "2026-09-30"
+        }
       },
       {
         "nom": "Basket Club Dionysien 2",
@@ -138,16 +141,19 @@
       "date": "2026-09-13",
       "heure": "10:30",
       "duree": 90,
-      "domicile": true,
+      "domicile": false,
       "adversaire": "Basket Club St Paul 2",
       "adversaireCourt": "Saint-Paul 2",
       "sigle": "BCSP2",
       "logo": null,
       "ville": "Saint-Paul",
-      "lieu": "gymnase",
-      "entreeLibre": true,
-      "statut": "a-venir",
-      "score": null
+      "lieu": null,
+      "entreeLibre": false,
+      "statut": "joue",
+      "score": {
+        "mbc": 0,
+        "adverse": 20
+      }
     },
     {
       "journee": 2,
@@ -163,8 +169,11 @@
       "ville": "Saint-Denis",
       "lieu": "gymnase",
       "entreeLibre": true,
-      "statut": "a-venir",
-      "score": null
+      "statut": "joue",
+      "score": {
+        "mbc": 41,
+        "adverse": 44
+      }
     },
     {
       "journee": 3,
@@ -179,10 +188,17 @@
       "logo": "sbbc",
       "ville": "Saint-Benoît",
       "lieu": "bras-fusil",
-      "revision": { "n": 1, "le": "2026-09-24", "motif": "Salle communiquée : Gymnase de Bras-Fusil" },
+      "revision": {
+        "n": 1,
+        "le": "2026-09-24",
+        "motif": "Salle communiquée : Gymnase de Bras-Fusil"
+      },
       "entreeLibre": false,
-      "statut": "a-venir",
-      "score": null
+      "statut": "joue",
+      "score": {
+        "mbc": 31,
+        "adverse": 43
+      }
     },
     {
       "journee": 4,
@@ -200,7 +216,11 @@
       "entreeLibre": false,
       "statut": "annule",
       "motif": "Forfait général de l’adversaire",
-      "revision": { "n": 1, "le": "2026-09-30", "motif": "Rencontre annulée : forfait général des Aiglons d’Orient" },
+      "revision": {
+        "n": 1,
+        "le": "2026-09-30",
+        "motif": "Rencontre annulée : forfait général des Aiglons d’Orient"
+      },
       "score": null
     },
     {
@@ -217,8 +237,11 @@
       "ville": "Bras-Panon",
       "lieu": "gymnase",
       "entreeLibre": true,
-      "statut": "a-venir",
-      "score": null
+      "statut": "joue",
+      "score": {
+        "mbc": 44,
+        "adverse": 42
+      }
     },
     {
       "journee": 6,
@@ -226,14 +249,14 @@
       "date": "2026-11-08",
       "heure": "10:30",
       "duree": 90,
-      "domicile": true,
+      "domicile": false,
       "adversaire": "Basket Club Sainte-Suzanne",
       "adversaireCourt": "Sainte-Suzanne",
       "sigle": "BC2S",
       "logo": "bc2s",
       "ville": "Sainte-Suzanne",
-      "lieu": "gymnase",
-      "entreeLibre": true,
+      "lieu": null,
+      "entreeLibre": false,
       "statut": "a-venir",
       "score": null
     },
@@ -243,16 +266,19 @@
       "date": "2026-11-15",
       "heure": "10:30",
       "duree": 90,
-      "domicile": false,
+      "domicile": true,
       "adversaire": "Picks Basket La Possession 2",
       "adversaireCourt": "Picks La Possession 2",
       "sigle": "PICKS2",
       "logo": "picks3",
-      "ville": "La Possession",
+      "ville": "La Montagne",
       "lieu": null,
-      "entreeLibre": false,
-      "statut": "a-venir",
-      "score": null
+      "entreeLibre": true,
+      "statut": "joue",
+      "score": {
+        "mbc": 47,
+        "adverse": 58
+      }
     }
   ]
 }

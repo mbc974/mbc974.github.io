@@ -378,10 +378,13 @@
       "lieu": null,
       "entreeLibre": false,
       "affiche": null,
-      "statut": "a-venir",
-      "score": null,
+      "statut": "joue",
+      "score": {
+        "mbc": 67,
+        "adverse": 68
+      },
       "benevoles": [],
-      "intro": "2e journée aller de la 2e phase (Division 2, poule A), en déplacement chez Association MTG Basketball. Rencontre n° 8 du calendrier du Comité."
+      "intro": "Le MBC s’incline d’un point chez MTG Basketball (68–67)."
     },
     {
       "slug": "mbc-saint-pierre-3-4-decembre-2026",
@@ -400,14 +403,17 @@
       "lieu": "gymnase",
       "entreeLibre": true,
       "affiche": null,
-      "statut": "a-venir",
-      "score": null,
+      "statut": "joue",
+      "score": {
+        "mbc": 59,
+        "adverse": 65
+      },
       "benevoles": [
         "Responsable de salle",
         "Chrono",
         "eMarque"
       ],
-      "intro": "3e journée aller de la 2e phase (Division 2, poule A), au Gymnase de La Montagne. Rencontre n° 11 du calendrier du Comité. Entrée libre."
+      "intro": "À La Montagne, le MBC s’incline 59–65 face à Saint-Pierre 3."
     },
     {
       "slug": "mbc-dionysien-3-11-decembre-2026",
@@ -426,10 +432,13 @@
       "lieu": null,
       "entreeLibre": false,
       "affiche": null,
-      "statut": "a-venir",
-      "score": null,
+      "statut": "joue",
+      "score": {
+        "mbc": 56,
+        "adverse": 62
+      },
       "benevoles": [],
-      "intro": "4e journée aller de la 2e phase (Division 2, poule A), en déplacement chez Basket Club Dionysien 3. Rencontre n° 13 du calendrier du Comité."
+      "intro": "Le MBC s’incline 62–56 face au Basket Club Dionysien 3 au gymnase de Joinville."
     },
     {
       "slug": "mbc-saint-joseph-18-decembre-2026",
