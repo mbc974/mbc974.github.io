@@ -14072,3 +14072,26 @@ html:has(.ccb) .gmatch{--pin-bas:max(calc(var(--ccb-h,206px) + 16px),calc(148px 
    =========================================================================== */
 .kc__mult > span::before,.pay__mult::before{content:"3\00a0\00d7"}
 .kc__per--duo > span[data-t]::before{content:attr(data-t)}
+
+/* Matchs : dimensionner les écussons selon la place dans chaque carte. */
+.sec-head .h2, .sec-head .h2 .hl { line-height: 1.08; letter-spacing: -.012em; }
+#matchsTitle .hl { display: block; }
+@media (min-width:980px) {
+  .mc .mc__duo:not(.mc__duo--seul) { grid-template-columns: minmax(0,1fr) minmax(0,1.12fr); }
+  .mc .mc-res .mc-board { grid-template-rows: repeat(2, minmax(min-content,1fr)); }
+  .mc .mc-res .mc-row { align-self: stretch; }
+}
+.mc .mc-duel { gap: clamp(.45rem,2.4cqi,1rem); padding-block: 1.4rem; }
+.mc .mc-duel > .mc-team { min-width: 0; padding-inline: .5rem; }
+.mc .mc-duel .mc-vs { width: clamp(36px,10cqi,58px); font-size: clamp(1rem,4cqi,1.4rem); }
+.mc .mc-duel .mc-team > .mc-crest { --mc-c: min(100px,86cqi); max-width: 100%; aspect-ratio: 1; }
+.mc .mc-duel .mc-team > .mc-crest--sigle { font-size: min(1.6rem,20cqi); }
+.mc .mc-duel .mc-team .mc-team__n { max-width:100%; white-space: normal; overflow-wrap:anywhere; font-size:clamp(.95rem,17cqi,1.7rem); line-height:1.24; }
+.mc .mc-fact dd, .mc .mc-row__n, .mc .mc-bilan, .mc .mc-i__corps { min-width:0; white-space:normal; overflow-wrap:anywhere; line-height:1.3; }
+.mc .mc-fact--date dd { font-size:clamp(1.15rem,6.3cqi,1.75rem); }
+.mc .mc-row__s { line-height:1.14; }
+.mc .mc-res .mc-bilan + .mc-bilan { margin-top:.5rem; }
+@container mc-slot (max-width: 360px) {
+  .mc .mc-duel { padding-inline:.65rem; }
+  .mc .mc-duel > .mc-team { padding-inline:.3rem; }
+}
