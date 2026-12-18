@@ -2619,3 +2619,89 @@ MBC.dateLongue = function (d, avecAnnee) {
     else { tout(); demarrer(); }
   });
 })();
+
+/* Film du club : garder le panier dans le cadre selon le plan. */
+(function(){
+  const hero = document.querySelector('#hero');
+  const photo = hero && hero.querySelector('.hero__photo');
+  if (!photo) return;
+  const reduced = matchMedia('(prefers-reduced-motion:reduce)');
+  const style = document.createElement('style');
+  style.textContent = `
+    #hero .mbc-film{position:absolute;inset:0;z-index:1;overflow:hidden;opacity:0;transition:opacity .55s ease;background:radial-gradient(ellipse at 42% 36%,#233754,#0b1729 43%,#030a14 78%)}
+    #hero .mbc-film.ready{opacity:1}
+    #hero .mbc-film video{display:block;position:absolute;right:0;top:0;width:70%;width:min(72%,106svh);height:100%;object-fit:cover;object-position:50% 57%;mask-image:linear-gradient(to right,transparent,#000 30%);-webkit-mask-image:linear-gradient(to right,transparent,#000 30%)}
+    #hero .mbc-film::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#030a1490,transparent 40%),linear-gradient(90deg,#030a1480,transparent 68%)}
+    #hero .hero__h1-t{line-height:1.04;letter-spacing:-.012em}
+    #hero .mbc-play{position:absolute;z-index:5;right:clamp(16px,4vw,70px);bottom:clamp(28px,6vh,80px);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff85;color:white;background:#071321a8;backdrop-filter:blur(8px);cursor:pointer}
+    #hero .mbc-play[hidden]{display:none}
+    #hero .mbc-play:hover,#hero .mbc-play:focus-visible{outline:2px solid #ff9135;outline-offset:3px}
+    #hero .mbc-play::before{content:"";box-sizing:content-box;width:5px;height:14px;border-inline:3px solid currentColor}
+    #hero .mbc-play.stopped::before{width:0;height:0;border:8px solid transparent;border-left:12px solid currentColor;border-right:0;margin-left:3px}
+    @media(max-aspect-ratio:6/5){
+      #hero .mbc-film video{width:100%;mask-image:none;-webkit-mask-image:none}
+      #hero .mbc-film::after{background:linear-gradient(0deg,#030a14,#030a14aa 23%,transparent 60%)}
+    }
+    @media(max-width:850px),(orientation:portrait){#hero .mbc-play{bottom:auto;top:max(92px,12svh);right:16px}}
+    @media(prefers-reduced-motion:reduce){#hero .mbc-film{transition:none}}
+  `;
+  document.head.append(style);
+  const layer = document.createElement('div');
+  layer.className = 'mbc-film';
+  layer.setAttribute('aria-hidden','true');
+  const film = document.createElement('video');
+  film.muted = film.defaultMuted = film.loop = film.playsInline = true;
+  film.disablePictureInPicture = true;
+  film.setAttribute('playsinline','');
+  film.setAttribute('muted','');
+  layer.append(film);
+  photo.append(layer);
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'mbc-play stopped';
+  button.hidden = true;
+  hero.append(button);
+  let visible = false, manual = false, stopped = false;
+  function frame(t){
+    const rise = Math.min(1,Math.max(0,(t-5.37)/.55));
+    const y = t<1.36 ? 57 : t<2.76 ? 28 : t<4.92 ? 41 : t<7.44 ? 55-20*rise : 56;
+    film.style.objectPosition = '50% '+y+'%';
+  }
+  if (film.requestVideoFrameCallback) {
+    film.requestVideoFrameCallback(function follow(_,info){
+      frame(info.mediaTime);
+      film.requestVideoFrameCallback(follow);
+    });
+  } else film.ontimeupdate = () => frame(film.currentTime);
+  function label(paused) {
+    button.classList.toggle('stopped',paused);
+    button.setAttribute('aria-label',paused ? 'Lire la vidéo du MBC' : 'Mettre la vidéo en pause');
+  }
+  function update(){
+    if ((reduced.matches || navigator.connection?.saveData) && !manual) {
+      film.pause();
+      layer.classList.remove('ready');
+      button.hidden = false;
+      label(true);
+      return;
+    }
+    if (document.hidden || !visible || stopped) { film.pause(); return; }
+    if (!film.hasAttribute('src')) film.src = '/assets/videos/mbc-mobile-26.mp4';
+    film.play().catch(err => {
+      if (err.name === 'NotAllowedError') {
+        stopped = true;
+        label(true);
+        button.hidden = false;
+      }
+    });
+  }
+  film.onplaying = () => { layer.classList.add('ready'); label(false); button.hidden = false; };
+  film.onpause = () => label(true);
+  film.onerror = () => { layer.classList.remove('ready'); button.hidden = true; };
+  button.onclick = () => { manual = true; stopped = !film.paused; update(); };
+  document.addEventListener('visibilitychange',update);
+  reduced.addEventListener('change',() => { manual = stopped = false; update(); });
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; update(); }).observe(hero);
+  } else { visible = true; update(); }
+})();

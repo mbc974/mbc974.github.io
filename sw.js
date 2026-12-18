@@ -5,7 +5,7 @@
    ⚠️  Bump le nom du cache (mbc-vN) à chaque déploiement
        important pour purger l'ancien contenu.
    ============================================================ */
-const CACHE = 'mbc-f2e2ac01-a9179608-5eb20c88-prm-phase2-f4d722ba';
+const CACHE = 'mbc-f2e2ac01-a9179608-5eb20c88-hero-film-26';
 const OFFLINE_URL = '/offline.html';
 const PRECACHE = [
   '/',
@@ -56,7 +56,7 @@ self.addEventListener('activate', function (e) {
 
 self.addEventListener('fetch', function (e) {
   var req = e.request;
-  if (req.method !== 'GET') return;
+  if (req.method !== 'GET' || req.destination === 'video' || req.headers.has('range')) return;
   var url = new URL(req.url);
   // Cross-origin (Yapla, Google Maps après clic, réseaux sociaux…) : on laisse
   // le réseau gérer. Les polices, elles, sont désormais servies par cette origine
