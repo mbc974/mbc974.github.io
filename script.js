@@ -2662,9 +2662,17 @@ MBC.dateLongue = function (d, avecAnnee) {
   button.hidden = true;
   hero.append(button);
   let visible = false, manual = false, stopped = false;
+  // Début du plan en secondes et position verticale du cadrage (%).
+  const plans = [[0,57],[1.32,16],[3.72,28],[5,41],[7.32,49],[9.48,52],
+    [11.6,49],[13.76,48],[14.56,54],[15.76,52],[16.72,44],[17.44,55],[19.92,56]];
   function frame(t){
-    const rise = Math.min(1,Math.max(0,(t-5.37)/.55));
-    const y = t<1.36 ? 57 : t<2.76 ? 28 : t<4.92 ? 41 : t<7.44 ? 55-20*rise : 56;
+    let y = 57;
+    for (const [start, position] of plans) {
+      if (t < start) break;
+      y = position;
+    }
+    if (t >= 1.32 && t < 3.72) y += 14 * Math.min(1,(t-1.32)/1.2);
+    if (t >= 17.44 && t < 19.92) y -= 20 * Math.min(1,Math.max(0,(t-17.89)/.55));
     film.style.objectPosition = '50% '+y+'%';
   }
   if (film.requestVideoFrameCallback) {
@@ -2686,7 +2694,7 @@ MBC.dateLongue = function (d, avecAnnee) {
       return;
     }
     if (document.hidden || !visible || stopped) { film.pause(); return; }
-    if (!film.hasAttribute('src')) film.src = '/assets/videos/mbc-mobile-26.mp4';
+    if (!film.hasAttribute('src')) film.src = '/assets/videos/mbc-collectif-26.mp4';
     film.play().catch(err => {
       if (err.name === 'NotAllowedError') {
         stopped = true;
