@@ -2634,7 +2634,7 @@ MBC.dateLongue = function (d, avecAnnee) {
       .ecran1 > #hero.hero{align-items:center!important;padding-block:calc(72px + 3svh) 3svh!important}
       #hero .hero__inner{padding-bottom:0}
       #hero .hero__h1{--hf:clamp(3.2rem,min(6.6vw,11.3svh),8.35rem)}
-      #hero .hero__h1::before{content:"La Montagne Basket Club";display:flex;align-items:center;
+      #hero .hero__h1::before{content:"Saint-Denis · La Réunion";display:flex;align-items:center;
         font:600 clamp(.85rem,1.05vw,1.1rem)/1.4 var(--ff-cond);text-transform:uppercase;letter-spacing:.21em;
         color:#d5e0ed;background:linear-gradient(#f28a2b,#f28a2b) left center/2.5rem 2px no-repeat;
         padding-left:3.4rem;margin-bottom:clamp(1.25rem,3svh,2.4rem)}
@@ -2664,9 +2664,35 @@ MBC.dateLongue = function (d, avecAnnee) {
       #hero .mbc-film::after{background:linear-gradient(0deg,#030a14,#030a14aa 23%,transparent 60%)}
     }
     @media(max-width:850px),(orientation:portrait){#hero .mbc-play{bottom:auto;top:max(92px,12svh);right:16px}}
+
+    #hero .mbc-relief{display:none}
+    @media(min-width:901px) and (min-aspect-ratio:6/5){
+      .ecran1 > #hero.hero{padding-block:calc(72px + 3svh) clamp(3svh,calc(24svh - 92px),21svh)!important}
+      #hero .hero__h1{position:relative}
+      #hero .hero__h1::before{content:"Saint-Denis · La Réunion";letter-spacing:.23em}
+    }
+    @media(min-width:901px) and (min-height:685px) and (min-aspect-ratio:6/5){
+      #hero .mbc-relief{display:block;position:absolute;pointer-events:none;bottom:calc(100% + .15svh);left:-1%;
+        width:min(43vw,calc(61svh - 190px),760px);mask-image:linear-gradient(90deg,transparent,#000 13%,#000 67%,transparent)}
+      #hero .mbc-relief svg{display:block;width:100%;height:auto;mask-image:linear-gradient(#000 52%,transparent 99%)}
+    }
+    @media(max-width:640px) and (min-height:690px){.ecran1 > #hero.hero{padding-bottom:11svh!important}}
     @media(prefers-reduced-motion:reduce){#hero .mbc-film{transition:none}}
   `;
   document.head.append(style);
+  // Crêtes de La Montagne et ballon levant, dessin décoratif.
+  const title = hero.querySelector('.hero__h1');
+  if (title) {
+    const relief = document.createElement('div');
+    relief.className = 'mbc-relief';
+    relief.setAttribute('aria-hidden','true');
+    const ridges = Array.from({length:16}, (_,i) => {
+      const t = i/16;
+      return '<path d="M-100 '+(128+i*4)+' Q25 '+(98+i*4)+' 82 '+(73+i*6)+' L128 '+(88+i*5)+' L201 '+(47+i*7)+' L218 '+(50+i*7)+' L264 '+(23+i*8)+' L350 '+(80+i*4)+' L391 '+(61+i*5)+' Q485 '+(105+i*3)+' 705 '+(120+i*4)+'" stroke="'+(i===0?'#99bad5':'#598bab')+'" opacity="'+(i===0 ? .9 : .72-t*.55)+'"/>';
+    }).join('');
+    relief.innerHTML = '<svg viewBox="0 0 640 174" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="mbc-glow"><stop stop-color="#ff9138" stop-opacity=".36"/><stop offset="1" stop-color="#ff9138" stop-opacity="0"/></radialGradient><linearGradient id="mbc-sun" x2="0" y2="1"><stop stop-color="#ffad54"/><stop offset="1" stop-color="#ea6414"/></linearGradient><clipPath id="mbc-horizon"><path d="M220 0H411V60L391 61L350 80L264 23Z"/></clipPath></defs><circle cx="334" cy="58" r="95" fill="url(#mbc-glow)"/><g clip-path="url(#mbc-horizon)"><circle cx="334" cy="58" r="41" fill="url(#mbc-sun)"/><g stroke="#45291e" stroke-width="2.4" transform="rotate(-22 334 58)"><path d="M293 58H375M334 17V99M308 26Q341 58 308 90M360 26Q327 58 360 90"/></g></g><g stroke-linejoin="round" stroke-width="1.15">'+ridges+'</g></svg>';
+    title.prepend(relief);
+  }
   const hd = matchMedia('(min-width: 760px) and (min-aspect-ratio: 4/5)');
   const layer = document.createElement('div');
   layer.className = 'mbc-film';
