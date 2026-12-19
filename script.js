@@ -2630,6 +2630,27 @@ MBC.dateLongue = function (d, avecAnnee) {
   style.textContent = `
     #hero .mbc-film{position:absolute;inset:0;z-index:1;overflow:hidden;opacity:0;transition:opacity .55s ease;background:radial-gradient(ellipse at 42% 36%,#233754,#0b1729 43%,#030a14 78%)}
     #hero .mbc-film.ready{opacity:1}
+    @media(min-width:901px) and (min-aspect-ratio:6/5) {
+      .ecran1 > #hero.hero{align-items:center!important;padding-block:calc(72px + 3svh) 3svh!important}
+      #hero .hero__inner{padding-bottom:0}
+      #hero .hero__h1{--hf:clamp(3.2rem,min(6.6vw,11.3svh),8.35rem)}
+      #hero .hero__h1::before{content:"La Montagne Basket Club";display:flex;align-items:center;
+        font:600 clamp(.85rem,1.05vw,1.1rem)/1.4 var(--ff-cond);text-transform:uppercase;letter-spacing:.21em;
+        color:#d5e0ed;background:linear-gradient(#f28a2b,#f28a2b) left center/2.5rem 2px no-repeat;
+        padding-left:3.4rem;margin-bottom:clamp(1.25rem,3svh,2.4rem)}
+      #hero .hero__cta{margin-top:clamp(1.3rem,3.8svh,3rem)}
+      #hero .hero__inner .hero__h1-t{font-weight:400;line-height:1.09;letter-spacing:.002em}
+      #hero .hero__inner .hw{margin-top:1rem}
+      #hero .mbc-film.ready video{width:min(65%,105svh,1080px);right:max(0px,calc(50% - 1120px));mask-image:linear-gradient(to right,transparent,#000 30%)}
+      #hero .mbc-film.ready{background:radial-gradient(ellipse at 47% 42%,#1a304c,#091626 44%,#030a14 79%)}
+      #hero .mbc-play{right:max(4vw,calc(50% - 995px))}
+    }
+    @media(min-width:2240px){
+      #hero .mbc-film.ready video{mask-image:linear-gradient(to right,transparent,#000 26%,#000 82%,transparent)}
+    }
+    @media(max-width:640px) and (min-height:670px){
+      .ecran1 > #hero.hero{padding-bottom:8svh!important}
+    }
     #hero .mbc-film video{display:block;position:absolute;right:0;top:0;width:70%;width:min(72%,106svh);height:100%;object-fit:cover;object-position:50% 57%;mask-image:linear-gradient(to right,transparent,#000 30%);-webkit-mask-image:linear-gradient(to right,transparent,#000 30%)}
     #hero .mbc-film::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#030a1490,transparent 40%),linear-gradient(90deg,#030a1480,transparent 68%)}
     #hero .hero__h1-t{line-height:1.04;letter-spacing:-.012em}
@@ -2646,6 +2667,7 @@ MBC.dateLongue = function (d, avecAnnee) {
     @media(prefers-reduced-motion:reduce){#hero .mbc-film{transition:none}}
   `;
   document.head.append(style);
+  const hd = matchMedia('(min-width: 760px) and (min-aspect-ratio: 4/5)');
   const layer = document.createElement('div');
   layer.className = 'mbc-film';
   layer.setAttribute('aria-hidden','true');
@@ -2694,7 +2716,9 @@ MBC.dateLongue = function (d, avecAnnee) {
       return;
     }
     if (document.hidden || !visible || stopped) { film.pause(); return; }
-    if (!film.hasAttribute('src')) film.src = '/assets/videos/mbc-collectif-26.mp4';
+    if (!film.hasAttribute('src')) {
+      film.src = hd.matches ? '/assets/videos/mbc-collectif-hd.mp4' : '/assets/videos/mbc-collectif-26.mp4';
+    }
     film.play().catch(err => {
       if (err.name === 'NotAllowedError') {
         stopped = true;
